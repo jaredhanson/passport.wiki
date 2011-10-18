@@ -1,3 +1,3 @@
 ## Maintainers
 
-[[Deliver a Release]]
+[[How To Deliver a Release]]
