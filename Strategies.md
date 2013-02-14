@@ -76,7 +76,6 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Readability](https://github.com/jaredhanson/passport-readability)
 - [RunKeeper](https://github.com/jaredhanson/passport-runkeeper)
 - [SmugMug](https://github.com/jaredhanson/passport-smugmug)
-- [SharePoint](https://github.com/QuePort/passport-sharepoint)
 - [SoundCloud](https://github.com/jaredhanson/passport-soundcloud)
 - [StatusNet](https://github.com/zoowar/passport-statusnet)
 - [Steam](https://github.com/liamcurry/passport-steam)
@@ -110,6 +109,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 ### [Content Management Systems](#enterprise-identity-management)
 
 - [Drupal](https://github.com/mixmarket/passport-drupal) — [Drupal](http://drupal.org/)-powered sites using [OAuth Login Provider](http://drupal.org/project/oauthloginprovider) module
+- [SharePoint](https://github.com/QuePort/passport-sharepoint) — for use with SharePoint 2013 on-premise and Office 365 using OAuth 2.0
 
 <a name="api"></a>
 ## [API](#api)
