@@ -2,6 +2,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 
 # Table of Contents
 - [Providers](#providers)
+- [API](#providers)
 
 <a name="providers"></a>
 ## [Providers](#providers)
@@ -73,3 +74,13 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Yahoo!](https://github.com/jaredhanson/passport-yahoo-oauth) — OAuth 1.0
 - [Yammer](https://github.com/jaredhanson/passport-yammer)
 - [Yandex](https://github.com/gurugray/passport-yandex)
+
+<a name="api"></a>
+## [API](#api)
+
+- [Basic](https://github.com/jaredhanson/passport-http) — HTTP Basic scheme, [RFC 2617](http://tools.ietf.org/html/rfc2617)
+- [Bearer](https://github.com/jaredhanson/passport-http-bearer) — HTTP Bearer scheme
+- [Digest](https://github.com/jaredhanson/passport-http)
+- [OAuth](https://github.com/jaredhanson/passport-http-oauth) — HTTP OAuth scheme
+- [OAuth 2.0 Client Password](https://github.com/jaredhanson/passport-oauth2-client-password) — OAuth 2.0 client password
+- [Hash](https://github.com/yuri-karadzhov/passport-hash)
