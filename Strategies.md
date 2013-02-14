@@ -37,7 +37,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Gowalla](https://github.com/jaredhanson/passport-gowalla)
 - [HackID](https://github.com/HackBerkeley/passport-hackid)
 - [Instagram](https://github.com/jaredhanson/passport-instagram)
-- [Intuit](https://github.com/jaredhanson/passport-intuit) - OpenID
+- [Intuit](https://github.com/jaredhanson/passport-intuit) — OpenID
 - [Intuit](https://github.com/jaredhanson/passport-intuit-oauth) — OAuth 1.0
 - [Justin.tv](https://github.com/jaredhanson/passport-justintv)
 - [LinkedIn](https://github.com/jaredhanson/passport-linkedin)
