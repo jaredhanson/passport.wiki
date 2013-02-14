@@ -7,6 +7,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Enterprise](#enterprise)
   - [Identity Management](#enterprise-identity-management)
   - [Content Management Systems](#enterprise-content-management-systems)
+  - [Service Integration](#enterprise-service-integration)
 - [API](#api)
 - [Other](#other)
 
@@ -128,6 +129,11 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 
 - [Drupal](https://github.com/mixmarket/passport-drupal) — [Drupal](http://drupal.org/)-powered sites using [OAuth Login Provider](http://drupal.org/project/oauthloginprovider) module
 - [SharePoint](https://github.com/QuePort/passport-sharepoint) — for use with SharePoint 2013 on-premise and Office 365 using OAuth 2.0
+
+<a name="enterprise-service-integration"></a>
+### [Service Integration](#enterprise-service-integration)
+
+- [Windows Azure](https://github.com/auth0/passport-azure-store) — for SSO with [Windows Azure](http://www.windowsazure.com/) [Store](http://www.windowsazure.com/en-us/store/overview/) management portal
 
 <a name="api"></a>
 ## [API](#api)
