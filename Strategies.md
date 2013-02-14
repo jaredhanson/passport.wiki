@@ -1,6 +1,6 @@
 Strategies listed on this page can be used by Passport for authentication.  If you have implemented a strategy, please add it to the list so the community can find and use it.
 
-# Table of contents
+# Table of Contents
 - [Providers](#providers)
 
 <a name="providers"></a>
