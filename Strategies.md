@@ -1,9 +1,25 @@
 Strategies listed on this page can be used by Passport for authentication.  If you have implemented a strategy, please add it to the list so the community can find and use it.
 
 # Table of Contents
+- [Forms](#forms)
+- [Standards](#standards)
 - [Providers](#providers)
 - [API](#api)
 - [Other](#other)
+
+<a name="forms"></a>
+## [Forms](#forms)
+
+- [Local](https://github.com/jaredhanson/passport-local) — username and password form submission
+
+- [Standards](#standards)
+
+- [OpenID](https://github.com/jaredhanson/passport-openid)
+- [OAuth](https://github.com/jaredhanson/passport-oauth) — implements OAuth 1.0 and OAuth 2.0
+- [BrowserID](https://github.com/jaredhanson/passport-browserid)
+- [SAML](https://github.com/bergie/passport-saml) — implements SAML 2.0
+- [WS-Federation + SAML 2.0](https://github.com/auth10/passport-wsfed-saml2) — implements WS-Federation with support for SAML 2.0 tokens
+- [WebID](https://github.com/magnetik/passport-webid) — implements [WebID](http://www.w3.org/wiki/WebID)
 
 <a name="providers"></a>
 ## [Providers](#providers)
@@ -23,7 +39,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Dwolla](https://github.com/jaredhanson/passport-dwolla)
 - [Evernote](https://github.com/jaredhanson/passport-evernote)
 - [Facebook](https://github.com/jaredhanson/passport-facebook)
-- [FamilySearch](https://github.com/jaredhanson/passport-familysearch) - OAuth, OAuth 2.0
+- [FamilySearch](https://github.com/jaredhanson/passport-familysearch) — OAuth, OAuth 2.0
 - [Fitbit](https://github.com/jaredhanson/passport-fitbit)
 - [Flattr](https://github.com/freenerd/passport-flattr)
 - [Flickr](https://github.com/johnnyhalife/passport-flickr)
