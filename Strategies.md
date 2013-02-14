@@ -6,6 +6,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Providers](#providers)
 - [Enterprise](#enterprise)
   - [Identity Management](#enterprise-identity-management)
+  - [Content Management Systems](#enterprise-content-management-systems)
 - [API](#api)
 - [Other](#other)
 
@@ -104,6 +105,11 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Atlassian Crowd](https://bitbucket.org/knecht_andreas/passport-atlassian-crowd)
 - [OpenAM](https://github.com/alesium/passport-openam)
 - [OpenSSO](https://github.com/oroce/passport-opensso)
+
+<a name="enterprise-content-management-systems"></a>
+### [Content Management Systems](#enterprise-identity-management)
+
+- [Drupal](https://github.com/mixmarket/passport-drupal) — [Drupal](http://drupal.org/)-powered sites using [OAuth Login Provider](http://drupal.org/project/oauthloginprovider) module
 
 <a name="api"></a>
 ## [API](#api)
