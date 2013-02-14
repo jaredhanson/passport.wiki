@@ -2,7 +2,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 
 # Table of Contents
 - [Providers](#providers)
-- [API](#providers)
+- [API](#api)
 
 <a name="providers"></a>
 ## [Providers](#providers)
