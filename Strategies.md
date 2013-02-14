@@ -4,6 +4,8 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Forms](#forms)
 - [Standards](#standards)
 - [Providers](#providers)
+- [Enterprise](#enterprise)
+  - [Identity Management](#enterprise-identity-management)
 - [API](#api)
 - [Other](#other)
 
@@ -92,6 +94,16 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Yahoo!](https://github.com/jaredhanson/passport-yahoo-oauth) — OAuth
 - [Yammer](https://github.com/jaredhanson/passport-yammer)
 - [Yandex](https://github.com/gurugray/passport-yandex)
+
+<a name="enterprise"></a>
+## [Enterprise](#enterprise)
+
+<a name="enterprise-identity-management"></a>
+### [Identity Management](#enterprise-identity-management)
+
+- [Atlassian Crowd](https://bitbucket.org/knecht_andreas/passport-atlassian-crowd)
+- [OpenAM](https://github.com/alesium/passport-openam)
+- [OpenSSO](https://github.com/oroce/passport-opensso)
 
 <a name="api"></a>
 ## [API](#api)
