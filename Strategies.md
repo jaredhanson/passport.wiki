@@ -26,7 +26,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Fitbit](https://github.com/jaredhanson/passport-fitbit)
 - [Flattr](https://github.com/freenerd/passport-flattr)
 - [Flickr](https://github.com/johnnyhalife/passport-flickr)
-- [Force.com](https://github.com/joshbirk/passport-forcedotcom) — Salesforce, Database.com
+- [Force.com](https://github.com/joshbirk/passport-forcedotcom) — used with Salesforce, Force.com, and Database.com
 - [Foursquare](https://github.com/jaredhanson/passport-foursquare)
 - [FreedomWorks](https://github.com/carlos8f/passport-freedomworks)
 - [Geeklist](https://github.com/despekiroule/passport-geeklist)
@@ -79,8 +79,8 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 ## [API](#api)
 
 - [Basic](https://github.com/jaredhanson/passport-http) — HTTP Basic scheme, [RFC 2617](http://tools.ietf.org/html/rfc2617)
-- [Bearer](https://github.com/jaredhanson/passport-http-bearer) — HTTP Bearer scheme
-- [Digest](https://github.com/jaredhanson/passport-http)
-- [OAuth](https://github.com/jaredhanson/passport-http-oauth) — HTTP OAuth scheme
-- [OAuth 2.0 Client Password](https://github.com/jaredhanson/passport-oauth2-client-password) — OAuth 2.0 client password
-- [Hash](https://github.com/yuri-karadzhov/passport-hash)
+- [Bearer](https://github.com/jaredhanson/passport-http-bearer) — HTTP Bearer scheme, [RFC 6750](http://tools.ietf.org/html/rfc6750)
+- [Digest](https://github.com/jaredhanson/passport-http) — HTTP Digest scheme, [RFC 2617](http://tools.ietf.org/html/rfc2617)
+- [Hash](https://github.com/yuri-karadzhov/passport-hash) — hash query parameter or X-Auth-Hash header
+- [OAuth](https://github.com/jaredhanson/passport-http-oauth) — HTTP OAuth scheme,  [RFC 5849](http://tools.ietf.org/html/rfc5849)
+- [OAuth 2.0 Client Password](https://github.com/jaredhanson/passport-oauth2-client-password) — OAuth 2.0 client password, [RFC 6749](http://tools.ietf.org/html/rfc6749#section-2.3.1)
