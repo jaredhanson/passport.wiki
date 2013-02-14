@@ -12,7 +12,8 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 
 - [Local](https://github.com/jaredhanson/passport-local) — username and password form submission
 
-- [Standards](#standards)
+<a name="standards"></a>
+## [Forms](#standards)
 
 - [OpenID](https://github.com/jaredhanson/passport-openid)
 - [OAuth](https://github.com/jaredhanson/passport-oauth) — implements OAuth 1.0 and OAuth 2.0
