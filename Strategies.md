@@ -25,20 +25,20 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Fitbit](https://github.com/jaredhanson/passport-fitbit)
 - [Flattr](https://github.com/freenerd/passport-flattr)
 - [Flickr](https://github.com/johnnyhalife/passport-flickr)
-- [Force.com](https://github.com/joshbirk/passport-forcedotcom) (Salesforce, Database.com)
+- [Force.com](https://github.com/joshbirk/passport-forcedotcom) — Salesforce, Database.com
 - [Foursquare](https://github.com/jaredhanson/passport-foursquare)
 - [FreedomWorks](https://github.com/carlos8f/passport-freedomworks)
 - [Geeklist](https://github.com/despekiroule/passport-geeklist)
 - [Geoloqi](https://github.com/jaredhanson/passport-geoloqi)
 - [GitHub](https://github.com/jaredhanson/passport-github)
 - [Goodreads](https://github.com/jaredhanson/passport-goodreads)
-- [Google](https://github.com/jaredhanson/passport-google) - OpenID
-- [Google](https://github.com/jaredhanson/passport-google-oauth) - OAuth 1.0 and 2.0
+- [Google](https://github.com/jaredhanson/passport-google) — OpenID
+- [Google](https://github.com/jaredhanson/passport-google-oauth) — OAuth 1.0 and 2.0
 - [Gowalla](https://github.com/jaredhanson/passport-gowalla)
 - [HackID](https://github.com/HackBerkeley/passport-hackid)
 - [Instagram](https://github.com/jaredhanson/passport-instagram)
 - [Intuit](https://github.com/jaredhanson/passport-intuit) - OpenID
-- [Intuit](https://github.com/jaredhanson/passport-intuit-oauth) - OAuth 1.0
+- [Intuit](https://github.com/jaredhanson/passport-intuit-oauth) — OAuth 1.0
 - [Justin.tv](https://github.com/jaredhanson/passport-justintv)
 - [LinkedIn](https://github.com/jaredhanson/passport-linkedin)
 - [me2day](https://github.com/outsideris/passport-me2day)
@@ -47,8 +47,8 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Odnoklassniki](https://github.com/ozon1234/passport-odnoklassniki)
 - [Ohloh](https://github.com/jaredhanson/passport-ohloh)
 - [OpenStreetMap](https://github.com/jaredhanson/passport-openstreetmap)
-- [PayPal](https://github.com/jaredhanson/passport-paypal) - OpenID
-- [PayPal](https://github.com/jaredhanson/passport-paypal-oauth) - OAuth 2.0
+- [PayPal](https://github.com/jaredhanson/passport-paypal) — OpenID
+- [PayPal](https://github.com/jaredhanson/passport-paypal-oauth) — OAuth 2.0
 - [picplz](https://github.com/jaredhanson/passport-picplz)
 - [Rdio](https://github.com/jaredhanson/passport-rdio)
 - [Readability](https://github.com/jaredhanson/passport-readability)
@@ -69,7 +69,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [VKontakte](https://github.com/stevebest/passport-vkontakte)
 - [Windows Live](https://github.com/jaredhanson/passport-windowslive)
 - [Withings](https://github.com/mowens/passport-withings)
-- [Yahoo!](https://github.com/jaredhanson/passport-yahoo) - OpenID
-- [Yahoo!](https://github.com/jaredhanson/passport-yahoo-oauth) - OAuth 1.0
+- [Yahoo!](https://github.com/jaredhanson/passport-yahoo) — OpenID
+- [Yahoo!](https://github.com/jaredhanson/passport-yahoo-oauth) — OAuth 1.0
 - [Yammer](https://github.com/jaredhanson/passport-yammer)
 - [Yandex](https://github.com/gurugray/passport-yandex)
