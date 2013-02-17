@@ -86,6 +86,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [PayPal](https://github.com/jaredhanson/passport-paypal-oauth) — OAuth
 - [picplz](https://github.com/jaredhanson/passport-picplz)
 - [Pocket](https://github.com/Siedrix/passport-pocket)
+- [Rakuten](https://github.com/gologo13/passport-rakuten)
 - [Rdio](https://github.com/jaredhanson/passport-rdio)
 - [Readability](https://github.com/jaredhanson/passport-readability)
 - [RunKeeper](https://github.com/jaredhanson/passport-runkeeper)
@@ -111,6 +112,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [XING](https://github.com/pascal-bach/passport-xing)
 - [Yahoo!](https://github.com/jaredhanson/passport-yahoo) — OpenID
 - [Yahoo!](https://github.com/jaredhanson/passport-yahoo-oauth) — OAuth
+- [Yahoo! JAPAN](https://github.com/Lewuathe/passport-yj)
 - [Yammer](https://github.com/jaredhanson/passport-yammer)
 - [Yandex](https://github.com/gurugray/passport-yandex)
 
