@@ -86,6 +86,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [PayPal](https://github.com/jaredhanson/passport-paypal-oauth) — OAuth
 - [picplz](https://github.com/jaredhanson/passport-picplz)
 - [Pocket](https://github.com/Siedrix/passport-pocket)
+- [Podio](https://github.com/appsattic/passport-podio)
 - [Rakuten](https://github.com/gologo13/passport-rakuten)
 - [Rdio](https://github.com/jaredhanson/passport-rdio)
 - [Readability](https://github.com/jaredhanson/passport-readability)
