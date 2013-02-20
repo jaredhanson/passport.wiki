@@ -123,6 +123,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 <a name="enterprise-identity-management"></a>
 ### [Identity Management](#enterprise-identity-management)
 
+- [Windows Authentication](https://github.com/auth0/passport-windowsauth) — integration with IIS and Active Directory
 - [Atlassian Crowd](https://bitbucket.org/knecht_andreas/passport-atlassian-crowd)
 - [OpenAM](https://github.com/alesium/passport-openam)
 - [OpenSSO](https://github.com/oroce/passport-opensso)
