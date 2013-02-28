@@ -7,6 +7,7 @@ Modules listed on this page are related to Passport in useful ways.
 <a name="framework-integration"></a>
 ## [Framework Integration](#framework-integration)
 
+- [derby-auth](https://github.com/lefnire/derby-auth) — integration with [Derby](http://derbyjs.com/)
 - [Travelogue](https://github.com/thegoleffect/travelogue) — integration with [hapi](http://walmartlabs.github.com/hapi/)
 
 <a name="user-management"></a>
