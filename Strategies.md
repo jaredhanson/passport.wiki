@@ -40,10 +40,12 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Auth0](https://github.com/auth0/passport-auth0)
 - [Authic](https://github.com/authic/passport-authic)
 - [Bitbucket](https://github.com/jaredhanson/passport-bitbucket)
+- [Box](https://github.com/bluedge/passport-box)
 - [Buffer](https://github.com/despekiroule/passport-bufferapp)
 - [Cloud Foundry](https://github.com/rajaraodv/passport-cloudfoundry) — OAuth 2.0
 - [Cloud Foundry](https://github.com/rajaraodv/passport-cloudfoundry-openidconnect) — OpenID Connect
 - [DailyCred](https://github.com/hstove/passport-dailycred)
+- [Default Dynamics](https://github.com/cayasso/passport-dd)
 - [Desk.com](https://github.com/Mistat/passport-deskcom)
 - [Digg](https://github.com/jaredhanson/passport-digg)
 - [doctape](https://github.com/doctape/passport-doctape)
