@@ -1,7 +1,13 @@
 Modules listed on this page are related to Passport in useful ways.
 
 # Table of Contents
+- [Framework Integration](#framework-integration)
 - [User Management](#user-management)
+
+<a name="framework-integration"></a>
+## [Framework Integration](#framework-integration)
+
+- [Travelogue](https://github.com/thegoleffect/travelogue) — integration with [hapi](http://walmartlabs.github.com/hapi/)
 
 <a name="user-management"></a>
 ## [User Management](#user-management)
