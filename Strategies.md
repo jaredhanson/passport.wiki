@@ -92,6 +92,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Rakuten](https://github.com/gologo13/passport-rakuten)
 - [Rdio](https://github.com/jaredhanson/passport-rdio)
 - [Readability](https://github.com/jaredhanson/passport-readability)
+- [reddit](https://github.com/Slotos/passport-reddit)
 - [RunKeeper](https://github.com/jaredhanson/passport-runkeeper)
 - [Sina Weibo](https://github.com/kfll/passport-sina)
 - [Singly](https://github.com/Singly/passport-singly)
