@@ -111,6 +111,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Tumblr](https://github.com/jaredhanson/passport-tumblr)
 - [Twitter](https://github.com/jaredhanson/passport-twitter)
 - [University of Cambridge](https://github.com/ForbesLindesay/passport-raven) (Raven)
+- [University of Warwick](https://github.com/UniversityofWarwick/passport-warwick-sso-oauth)
 - [Urlship](https://github.com/urlship/passport-urlship)
 - [Vimeo](https://github.com/jaredhanson/passport-vimeo)
 - [VKontakte](https://github.com/stevebest/passport-vkontakte)
