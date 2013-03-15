@@ -122,6 +122,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Yahoo! JAPAN](https://github.com/Lewuathe/passport-yj)
 - [Yammer](https://github.com/jaredhanson/passport-yammer)
 - [Yandex](https://github.com/gurugray/passport-yandex)
+- [YouTube](https://github.com/jozzhart/passport-youtube)
 
 <a name="enterprise"></a>
 ## [Enterprise](#enterprise)
