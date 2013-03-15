@@ -100,6 +100,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [SoundCloud](https://github.com/jaredhanson/passport-soundcloud)
 - [StatusNet](https://github.com/zoowar/passport-statusnet)
 - [Steam](https://github.com/liamcurry/passport-steam)
+- [Stripe](https://github.com/huffpostlabs/passport-stripe)
 - [SUPINFO](https://github.com/godezinc/passport-supinfo)
 - [Teambox](https://github.com/teambox/passport-teambox)
 - [Texas School Safety Center](https://github.com/TxSSC/passport-txssc)
