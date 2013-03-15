@@ -98,6 +98,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Singly](https://github.com/Singly/passport-singly)
 - [SmugMug](https://github.com/jaredhanson/passport-smugmug)
 - [SoundCloud](https://github.com/jaredhanson/passport-soundcloud)
+- [Stack Exchange](https://github.com/geNAZt/passport-stackexchange) — used with Stack Overflow, Server Fault, etc.
 - [StatusNet](https://github.com/zoowar/passport-statusnet)
 - [Steam](https://github.com/liamcurry/passport-steam)
 - [Stripe](https://github.com/huffpostlabs/passport-stripe)
