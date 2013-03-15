@@ -105,6 +105,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Teambox](https://github.com/teambox/passport-teambox)
 - [Texas School Safety Center](https://github.com/TxSSC/passport-txssc)
 - [Trade Me](https://github.com/Tumunu/passport-trademe)
+- [Trello](https://github.com/fuwaneko/passport-trello)
 - [TripIt](https://github.com/jaredhanson/passport-tripit)
 - [Tumblr](https://github.com/jaredhanson/passport-tumblr)
 - [Twitter](https://github.com/jaredhanson/passport-twitter)
