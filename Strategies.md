@@ -53,6 +53,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Dwolla](https://github.com/jaredhanson/passport-dwolla)
 - [Evernote](https://github.com/jaredhanson/passport-evernote)
 - [Everyplay](https://github.com/Everyplay/passport-everyplay)
+- [EyeEm](https://github.com/elmariachi111/passport-eyeem)
 - [Facebook](https://github.com/jaredhanson/passport-facebook)
 - [FamilySearch](https://github.com/jaredhanson/passport-familysearch) — OAuth, OAuth 2.0
 - [Fitbit](https://github.com/jaredhanson/passport-fitbit)
