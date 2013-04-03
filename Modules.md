@@ -16,3 +16,4 @@ Modules listed on this page are related to Passport in useful ways.
 ## [User Management](#user-management)
 
 - [Drywall.js](http://jedireza.github.com/drywall/) — A website and user system for Node.js.
+- [Passport-Local Mongoose](https://github.com/saintedlama/passport-local-mongoose) — [Mongoose](http://mongoosejs.com/) plugin that simplifies building username and password login.
