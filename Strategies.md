@@ -55,6 +55,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Everyplay](https://github.com/Everyplay/passport-everyplay)
 - [EyeEm](https://github.com/elmariachi111/passport-eyeem)
 - [Facebook](https://github.com/jaredhanson/passport-facebook)
+- [Facebook Token](https://github.com/drudge/passport-facebook-token) — authenticates a previously issued access token
 - [FamilySearch](https://github.com/jaredhanson/passport-familysearch) — OAuth, OAuth 2.0
 - [Fitbit](https://github.com/jaredhanson/passport-fitbit)
 - [Flattr](https://github.com/freenerd/passport-flattr)
@@ -111,6 +112,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [TripIt](https://github.com/jaredhanson/passport-tripit)
 - [Tumblr](https://github.com/jaredhanson/passport-tumblr)
 - [Twitter](https://github.com/jaredhanson/passport-twitter)
+- [Twitter Token](https://github.com/drudge/passport-twitter-token) — authenticates a previously issued OAuth token
 - [University of Cambridge](https://github.com/ForbesLindesay/passport-raven) (Raven)
 - [University of Warwick](https://github.com/UniversityofWarwick/passport-warwick-sso-oauth)
 - [Urlship](https://github.com/urlship/passport-urlship)
