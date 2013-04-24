@@ -82,6 +82,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [me2day](https://github.com/outsideris/passport-me2day)
 - [Meetup](https://github.com/jaredhanson/passport-meetup)
 - [mixi](https://bitbucket.org/fumito_ito/passport-mixi)
+- [Nate](https://github.com/pukapukan/passport-nate) — used with Nate and Cyworld
 - [Netflix](https://github.com/jaredhanson/passport-netflix)
 - [Odnoklassniki](https://github.com/ozon1234/passport-odnoklassniki)
 - [Ohloh](https://github.com/jaredhanson/passport-ohloh)
