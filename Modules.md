@@ -3,6 +3,7 @@ Modules listed on this page are related to Passport in useful ways.
 # Table of Contents
 - [Framework Adapters](#framework-adapters)
 - [User Management](#user-management)
+- [Authorization](#authorization)
 
 <a name="framework-adapters"></a>
 ## [Framework Adapters](#framework-adapters)
@@ -17,3 +18,8 @@ Modules listed on this page are related to Passport in useful ways.
 
 - [Drywall.js](http://jedireza.github.com/drywall/) — A website and user system for Node.js.
 - [Passport-Local Mongoose](https://github.com/saintedlama/passport-local-mongoose) — [Mongoose](http://mongoosejs.com/) plugin that simplifies building username and password login.
+
+<a name="authorization"></a>
+## [Authorization](#authorization)
+
+- [Authorized](https://github.com/tschaub/authorized) — Action based authorization middleware
