@@ -20,6 +20,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 ## [Standards](#standards)
 
 - [OpenID](https://github.com/jaredhanson/passport-openid)
+- [OpenID Connect](https://github.com/jaredhanson/passport-openidconnect)
 - [OAuth](https://github.com/jaredhanson/passport-oauth) — implements OAuth 1.0 and OAuth 2.0
 - [BrowserID](https://github.com/jaredhanson/passport-browserid)
 - [SAML](https://github.com/bergie/passport-saml) — implements SAML 2.0
