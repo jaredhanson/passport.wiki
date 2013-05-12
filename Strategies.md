@@ -175,6 +175,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 ## [Multi-Factor](#multi-factor)
 
 - [HOTP](https://github.com/jaredhanson/passport-hotp)
+- [TOTP](https://github.com/jaredhanson/passport-totp)
 
 <a name="other"></a>
 ## [Other](#other)
