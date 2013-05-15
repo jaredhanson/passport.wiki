@@ -16,6 +16,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 ## [Forms](#forms)
 
 - [Local](https://github.com/jaredhanson/passport-local) — username and password form submission
+- [Remember Me](https://github.com/jaredhanson/passport-remember-me) — remember me cookie
 
 <a name="standards"></a>
 ## [Standards](#standards)
