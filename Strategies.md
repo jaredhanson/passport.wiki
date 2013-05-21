@@ -143,6 +143,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 
 - [Apache mod_auth_tkt](https://github.com/optilude/passport-authtkt) — integration with Apache [mod_auth_tkt](http://www.openfusion.com.au/labs/mod_auth_tkt/)
 - [Windows Authentication](https://github.com/auth0/passport-windowsauth) — integration with IIS and Active Directory
+- [Windows Azure AD](https://github.com/MSOpenTech/passport-azure-ad) — integration with Windows Azure Active Directory using WS-Federation / SAML-P
 - [Atlassian Crowd](https://bitbucket.org/knecht_andreas/passport-atlassian-crowd)
 - [LDAP](https://github.com/vesse/passport-ldapauth)  — integration with LDAP directory services
 - [OpenAM](https://github.com/alesium/passport-openam)
