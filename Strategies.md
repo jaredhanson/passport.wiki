@@ -89,6 +89,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [mixi](https://bitbucket.org/fumito_ito/passport-mixi)
 - [Nate](https://github.com/pukapukan/passport-nate) — used with Nate and Cyworld
 - [Netflix](https://github.com/jaredhanson/passport-netflix)
+- [oDesk](https://github.com/dglittle/passport-odesk)
 - [Odnoklassniki](https://github.com/ozon1234/passport-odnoklassniki)
 - [Ohloh](https://github.com/jaredhanson/passport-ohloh)
 - [OpenStreetMap](https://github.com/jaredhanson/passport-openstreetmap)
