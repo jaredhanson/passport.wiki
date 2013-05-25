@@ -95,6 +95,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [OpenStreetMap](https://github.com/jaredhanson/passport-openstreetmap)
 - [PayPal](https://github.com/jaredhanson/passport-paypal) — OpenID
 - [PayPal](https://github.com/jaredhanson/passport-paypal-oauth) — OAuth
+- [Persona](https://github.com/jaredhanson/passport-persona) — BrowserID fallback IdP operated by Mozilla 
 - [picplz](https://github.com/jaredhanson/passport-picplz)
 - [Pocket](https://github.com/Siedrix/passport-pocket)
 - [Podio](https://github.com/appsattic/passport-podio)
