@@ -36,6 +36,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [37signals](https://github.com/jaredhanson/passport-37signals)
 - [500px](https://github.com/jeremybenaim/passport-500px)
 - [AllPlayers.com](https://github.com/AllPlayers/passport-allplayers)
+- [Amazon](https://github.com/jaredhanson/passport-amazon)
 - [AngelList](https://github.com/jaredhanson/passport-angellist)
 - [AOL](https://github.com/jaredhanson/passport-aol)
 - [App.net](https://github.com/mowens/passport-appdotnet)
