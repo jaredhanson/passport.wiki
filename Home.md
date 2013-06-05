@@ -1,4 +1,4 @@
-Welcome to the Passport wiki!
+Passport is authentication middleware for Node.js.
 
 ## Modules
 
