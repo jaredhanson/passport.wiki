@@ -8,6 +8,12 @@ Strategies implement support for specific authentication mechanisms, such as [Op
 
 [List of Strategies &raquo;](wiki/Strategies)
 
+#### Other
+
+Various other modules can be used in conjunction with or extend Passport, providing user management, authorization and access control, integration with other web frameworks, and other useful functionality.
+
+[List of Modules &raquo;](wiki/Modules)
+
 ## Maintainers
 
 [[How To Deliver a Release]]
