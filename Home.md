@@ -1,6 +1,6 @@
 Welcome to the Passport wiki!
 
-## Extend
+## Modules
 
 #### Strategies
 
