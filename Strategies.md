@@ -105,6 +105,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Rdio](https://github.com/jaredhanson/passport-rdio)
 - [Readability](https://github.com/jaredhanson/passport-readability)
 - [reddit](https://github.com/Slotos/passport-reddit)
+- [Renren](https://github.com/xinbenlv/passport-renren)
 - [RunKeeper](https://github.com/jaredhanson/passport-runkeeper)
 - [Sina Weibo](https://github.com/kfll/passport-sina)
 - [Singly](https://github.com/Singly/passport-singly)
