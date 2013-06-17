@@ -118,6 +118,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Stripe](https://github.com/huffpostlabs/passport-stripe)
 - [SUPINFO](https://github.com/godezinc/passport-supinfo)
 - [Teambox](https://github.com/teambox/passport-teambox)
+- [Tencent QQ](https://github.com/heroicyang/passport-tqq)
 - [Texas School Safety Center](https://github.com/TxSSC/passport-txssc)
 - [Trade Me](https://github.com/Tumunu/passport-trademe)
 - [Trello](https://github.com/fuwaneko/passport-trello)
