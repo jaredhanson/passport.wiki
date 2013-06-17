@@ -58,6 +58,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [douban](https://github.com/ktmud/passport-douban)
 - [Dropbox](https://github.com/jaredhanson/passport-dropbox)
 - [Dwolla](https://github.com/jaredhanson/passport-dwolla)
+- [Eventbrite](https://github.com/venkatperi/passport-eventbrite-oauth)
 - [Evernote](https://github.com/jaredhanson/passport-evernote)
 - [Everyplay](https://github.com/Everyplay/passport-everyplay)
 - [EyeEm](https://github.com/elmariachi111/passport-eyeem)
