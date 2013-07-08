@@ -80,6 +80,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Google](https://github.com/jaredhanson/passport-google-oauth) — OAuth, OAuth 2.0
 - [Gowalla](https://github.com/jaredhanson/passport-gowalla)
 - [HackID](https://github.com/HackBerkeley/passport-hackid)
+- [human/api](https://github.com/humanapi/passport-humanapi)
 - [Instagram](https://github.com/jaredhanson/passport-instagram)
 - [Intuit](https://github.com/jaredhanson/passport-intuit) — OpenID
 - [Intuit](https://github.com/jaredhanson/passport-intuit-oauth) — OAuth
