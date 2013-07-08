@@ -179,6 +179,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [OAuth](https://github.com/jaredhanson/passport-http-oauth) — HTTP OAuth scheme,  [RFC 5849](http://tools.ietf.org/html/rfc5849)
 - [OAuth 2.0 Client Password](https://github.com/jaredhanson/passport-oauth2-client-password) — OAuth 2.0 client password, [RFC 6749](http://tools.ietf.org/html/rfc6749#section-2.3.1)
 - [OAuth 2.0 JWT Client Assertion](https://github.com/xtuple/passport-oauth2-jwt-bearer) — JWT profile of OAuth 2.0 assertions, [draft-jones-oauth-jwt-bearer](http://tools.ietf.org/html/draft-jones-oauth-jwt-bearer)
+- [OAuth 2.0 Public Client](https://github.com/timshadel/passport-oauth2-public-client)
 
 <a name="multi-factor"></a>
 ## [Multi-Factor](#multi-factor)
