@@ -23,3 +23,4 @@ Modules listed on this page are related to Passport in useful ways.
 ## [Authorization](#authorization)
 
 - [Authorized](https://github.com/tschaub/authorized) — Action based authorization middleware
+- [connect-roles](https://github.com/ForbesLindesay/connect-roles) — Synchronous action based authorization middleware
