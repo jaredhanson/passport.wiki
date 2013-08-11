@@ -107,7 +107,6 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Rakuten](https://github.com/gologo13/passport-rakuten)
 - [Rdio](https://github.com/jaredhanson/passport-rdio)
 - [Readability](https://github.com/jaredhanson/passport-readability)
-- [ReverseProxy](https://github.com/steve-jansen/passport-reverseproxy) - Reverse HTTP Proxy authentication (e.g, IBM WebSeal)
 - [reddit](https://github.com/Slotos/passport-reddit)
 - [Renren](https://github.com/xinbenlv/passport-renren)
 - [RunKeeper](https://github.com/jaredhanson/passport-runkeeper)
@@ -159,6 +158,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [OpenAM](https://github.com/alesium/passport-openam)
 - [OpenSSO](https://github.com/oroce/passport-opensso)
 
+
 <a name="enterprise-content-management-systems"></a>
 ### [Content Management Systems](#enterprise-identity-management)
 
@@ -183,6 +183,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [OAuth 2.0 Client Password](https://github.com/jaredhanson/passport-oauth2-client-password) — OAuth 2.0 client password, [RFC 6749](http://tools.ietf.org/html/rfc6749#section-2.3.1)
 - [OAuth 2.0 JWT Client Assertion](https://github.com/xtuple/passport-oauth2-jwt-bearer) — JWT profile of OAuth 2.0 assertions, [draft-jones-oauth-jwt-bearer](http://tools.ietf.org/html/draft-jones-oauth-jwt-bearer)
 - [OAuth 2.0 Public Client](https://github.com/timshadel/passport-oauth2-public-client)
+- [ReverseProxy](https://github.com/steve-jansen/passport-reverseproxy) - Reverse HTTP Proxy authentication via custom HTTP Request Headers (e.g, IBM WebSeal, Apache against PAM)
 
 <a name="multi-factor"></a>
 ## [Multi-Factor](#multi-factor)
