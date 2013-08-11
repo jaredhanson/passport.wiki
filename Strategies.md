@@ -107,6 +107,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Rakuten](https://github.com/gologo13/passport-rakuten)
 - [Rdio](https://github.com/jaredhanson/passport-rdio)
 - [Readability](https://github.com/jaredhanson/passport-readability)
+- [ReverseProxy](https://github.com/steve-jansen/passport-reverseproxy) - Reverse HTTP Proxy authentication (e.g, IBM WebSeal)
 - [reddit](https://github.com/Slotos/passport-reddit)
 - [Renren](https://github.com/xinbenlv/passport-renren)
 - [RunKeeper](https://github.com/jaredhanson/passport-runkeeper)
