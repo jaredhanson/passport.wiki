@@ -144,6 +144,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Weibo](https://github.com/AndyShang/passport-weibo)
 - [Windows Live](https://github.com/jaredhanson/passport-windowslive)
 - [Withings](https://github.com/mowens/passport-withings)
+- [WordPress](https://github.com/mjpearson/passport-wordpress)
 - [XING](https://github.com/pascal-bach/passport-xing)
 - [Yahoo!](https://github.com/jaredhanson/passport-yahoo) — OpenID
 - [Yahoo!](https://github.com/jaredhanson/passport-yahoo-oauth) — OAuth
