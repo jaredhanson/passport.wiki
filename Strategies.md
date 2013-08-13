@@ -108,7 +108,8 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Persona](https://github.com/jaredhanson/passport-persona) — BrowserID fallback IdP operated by Mozilla 
 - [picplz](https://github.com/jaredhanson/passport-picplz)
 - [Pocket](https://github.com/Siedrix/passport-pocket)
-- [Podio](https://github.com/appsattic/passport-podio)
+- [Podio](https://github.com/mjpearson/passport-podio)
+- [Podio](https://github.com/chilts/passport-podio) — by [@chilts](https://github.com/chilts)
 - [Rakuten](https://github.com/gologo13/passport-rakuten)
 - [Rdio](https://github.com/jaredhanson/passport-rdio)
 - [Readability](https://github.com/jaredhanson/passport-readability)
