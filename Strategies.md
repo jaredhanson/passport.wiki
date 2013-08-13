@@ -92,6 +92,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Kreativität trifft Technik](https://github.com/ktt-ol/passport-ktt)
 - [LinkedIn](https://github.com/jaredhanson/passport-linkedin)
 - [Mail.Ru](https://github.com/tiberule/passport-mailru)
+- [MailChimp](https://github.com/brainflake/passport-mailchimp)
 - [me2day](https://github.com/outsideris/passport-me2day)
 - [Meetup](https://github.com/jaredhanson/passport-meetup)
 - [mixi](https://bitbucket.org/fumito_ito/passport-mixi)
