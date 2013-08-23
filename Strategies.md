@@ -134,6 +134,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Trello](https://github.com/fuwaneko/passport-trello)
 - [TripIt](https://github.com/jaredhanson/passport-tripit)
 - [Tumblr](https://github.com/jaredhanson/passport-tumblr)
+- [Twitch.tv](https://github.com/johnkernke/passport-twitchtv)
 - [Twitter](https://github.com/jaredhanson/passport-twitter)
 - [Twitter Token](https://github.com/drudge/passport-twitter-token) — authenticates a previously issued OAuth token
 - [University of Cambridge](https://github.com/ForbesLindesay/passport-raven) (Raven)
