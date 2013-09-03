@@ -45,6 +45,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Auth0](https://github.com/auth0/passport-auth0)
 - [Authic](https://github.com/authic/passport-authic)
 - [Baidu](https://github.com/xiaoao/passport-baidu)
+- [Beatport] (https://github.com/fastman/passport-beatport)
 - [Bitbucket](https://github.com/jaredhanson/passport-bitbucket)
 - [bitly](https://github.com/dreadjr/passport-bitly)
 - [Box](https://github.com/bluedge/passport-box)
