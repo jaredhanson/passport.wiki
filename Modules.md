@@ -24,3 +24,7 @@ Modules listed on this page are related to Passport in useful ways.
 
 - [Authorized](https://github.com/tschaub/authorized) — Action based authorization middleware
 - [connect-roles](https://github.com/ForbesLindesay/connect-roles) — Synchronous action based authorization middleware
+
+## Client-Side Libraries
+
+- https://github.com/PatrickHeneise/angular-digest-interceptor
