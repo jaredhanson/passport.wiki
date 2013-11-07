@@ -97,6 +97,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [MailChimp](https://github.com/brainflake/passport-mailchimp)
 - [me2day](https://github.com/outsideris/passport-me2day)
 - [Meetup](https://github.com/jaredhanson/passport-meetup)
+- [MercadoLibre](https://github.com/sdurandeu/passport-mercadolibre)
 - [mixi](https://bitbucket.org/fumito_ito/passport-mixi)
 - [MyUSA](https://github.com/Innovation-Toolkit/passport-myusa) — OAuth 2.0
 - [Nate](https://github.com/pukapukan/passport-nate) — used with Nate and Cyworld
