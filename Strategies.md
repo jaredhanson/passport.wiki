@@ -181,7 +181,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 <a name="enterprise-service-integration"></a>
 ### [Service Integration](#enterprise-service-integration)
 
-- [Heroku Add-on](https://github.com/auth0/passport-azure-store) — for [Heroku](https://www.heroku.com/) [Add-on Single Sign-on](https://devcenter.heroku.com/articles/add-on-single-sign-on)
+- [Heroku Add-on](https://github.com/auth0/passport-heroku-addon) — for [Heroku](https://www.heroku.com/) [Add-on Single Sign-on](https://devcenter.heroku.com/articles/add-on-single-sign-on)
 - [Windows Azure](https://github.com/auth0/passport-azure-store) — for SSO with [Windows Azure](http://www.windowsazure.com/) [Store](http://www.windowsazure.com/en-us/store/overview/) management portal
 
 <a name="api"></a>
