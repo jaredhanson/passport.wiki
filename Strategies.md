@@ -67,6 +67,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Everyplay](https://github.com/Everyplay/passport-everyplay)
 - [EyeEm](https://github.com/elmariachi111/passport-eyeem)
 - [Facebook](https://github.com/jaredhanson/passport-facebook)
+- [Facebook Canvas Apps](https://github.com/missinglink/passport-facebook-canvas)
 - [Facebook Token](https://github.com/drudge/passport-facebook-token) — authenticates a previously issued access token
 - [FamilySearch](https://github.com/jaredhanson/passport-familysearch) — OAuth, OAuth 2.0
 - [Fitbit](https://github.com/jaredhanson/passport-fitbit)
