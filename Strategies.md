@@ -95,7 +95,8 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Intuit](https://github.com/jaredhanson/passport-intuit-oauth) — OAuth
 - [Justin.tv](https://github.com/jaredhanson/passport-justintv)
 - [Kreativität trifft Technik](https://github.com/ktt-ol/passport-ktt)
-- [LinkedIn](https://github.com/jaredhanson/passport-linkedin)
+- [LinkedIn OAuth1.a](https://github.com/jaredhanson/passport-linkedin)
+- [LinkedIn OAuth2](https://github.com/auth0/passport-linkedin-oauth2)
 - [Mail.Ru](https://github.com/tiberule/passport-mailru)
 - [MailChimp](https://github.com/brainflake/passport-mailchimp)
 - [me2day](https://github.com/outsideris/passport-me2day)
