@@ -134,6 +134,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Stack Exchange](https://github.com/geNAZt/passport-stackexchange) — used with Stack Overflow, Server Fault, etc.
 - [StatusNet](https://github.com/zoowar/passport-statusnet)
 - [Steam](https://github.com/liamcurry/passport-steam)
+- [StockTwits](https://github.com/simov/passport-stocktwits)
 - [Stripe](https://github.com/huffpostlabs/passport-stripe)
 - [Strava](https://github.com/derrickpelletier/passport-strava)
 - [SUPINFO](https://github.com/godezinc/passport-supinfo)
