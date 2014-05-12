@@ -51,7 +51,8 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Bitbucket](https://github.com/jaredhanson/passport-bitbucket)
 - [bitly](https://github.com/dreadjr/passport-bitly)
 - [Box](https://github.com/bluedge/passport-box)
-- [Buffer](https://github.com/despekiroule/passport-bufferapp)
+- [Buffer](https://github.com/despekiroule/passport-bufferap)
+- [BlueMix](https://github.com/m1nhhoang/passport-bluemix)
 - [Chalkable](https://github.com/headlessme/passport-chalkable-oauth2)
 - [Cloud Foundry](https://github.com/rajaraodv/passport-cloudfoundry) — OAuth 2.0
 - [Cloud Foundry](https://github.com/rajaraodv/passport-cloudfoundry-openidconnect) — OpenID Connect
