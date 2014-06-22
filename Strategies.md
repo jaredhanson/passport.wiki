@@ -66,6 +66,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Dropbox](https://github.com/jaredhanson/passport-dropbox)
 - [Dropbox](https://github.com/florianheinemann/passport-dropbox-oauth2) - OAuth 2.0
 - [Dwolla](https://github.com/jaredhanson/passport-dwolla)
+- [Edmodo](https://github.com/zaption/passport-edmodo)
 - [Eventbrite](https://github.com/venkatperi/passport-eventbrite-oauth)
 - [Evernote](https://github.com/jaredhanson/passport-evernote)
 - [Everyplay](https://github.com/Everyplay/passport-everyplay)
