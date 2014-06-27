@@ -157,6 +157,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [University of Warwick](https://github.com/UniversityofWarwick/passport-warwick-sso-oauth)
 - [Urlship](https://github.com/urlship/passport-urlship)
 - [Vimeo](https://github.com/jaredhanson/passport-vimeo)
+- [Vimeo](https://github.com/mjpearson/passport-vimeo-oauth2) (OAuth2)
 - [VKontakte](https://github.com/stevebest/passport-vkontakte)
 - [Weibo](https://github.com/AndyShang/passport-weibo)
 - [Windows Live](https://github.com/jaredhanson/passport-windowslive)
