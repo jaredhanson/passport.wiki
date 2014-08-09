@@ -108,6 +108,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [miiCard](https://github.com/eugeniop/passport-miiCard)
 - [MixCloud](https://github.com/mjpearson/passport-mixcloud)
 - [mixi](https://bitbucket.org/fumito_ito/passport-mixi)
+- [MojeID](https://github.com/xmikus01/passport-mojeid)
 - [MyUSA](https://github.com/Innovation-Toolkit/passport-myusa) — OAuth 2.0
 - [Nate](https://github.com/pukapukan/passport-nate) — used with Nate and Cyworld
 - [Netflix](https://github.com/jaredhanson/passport-netflix)
