@@ -136,6 +136,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Slack](https://github.com/mjpearson/passport-slack)
 - [SmugMug](https://github.com/jaredhanson/passport-smugmug)
 - [SoundCloud](https://github.com/jaredhanson/passport-soundcloud)
+- [Spotify](https://github.com/JMPerez/passport-spotify)
 - [Stack Exchange](https://github.com/geNAZt/passport-stackexchange) — used with Stack Overflow, Server Fault, etc.
 - [StatusNet](https://github.com/zoowar/passport-statusnet)
 - [Steam](https://github.com/liamcurry/passport-steam)
