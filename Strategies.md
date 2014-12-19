@@ -135,6 +135,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Sina Weibo](https://github.com/kfll/passport-sina)
 - [Singly](https://github.com/Singly/passport-singly)
 - [Slack](https://github.com/mjpearson/passport-slack)
+- [Slice](https://github.com/rustinpc/passport-slice)
 - [SmugMug](https://github.com/jaredhanson/passport-smugmug)
 - [SoundCloud](https://github.com/jaredhanson/passport-soundcloud)
 - [Spotify](https://github.com/JMPerez/passport-spotify)
