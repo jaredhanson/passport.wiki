@@ -160,6 +160,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Twitter Token](https://github.com/drudge/passport-twitter-token) — authenticates a previously issued OAuth token
 - [University of Cambridge](https://github.com/ForbesLindesay/passport-raven) (Raven)
 - [University of Warwick](https://github.com/UniversityofWarwick/passport-warwick-sso-oauth)
+- [Untappd](https://github.com/shuhei/passport-untappd)
 - [Urlship](https://github.com/urlship/passport-urlship)
 - [Vimeo](https://github.com/jaredhanson/passport-vimeo)
 - [Vimeo](https://github.com/mjpearson/passport-vimeo-oauth2) — OAuth 2.0
