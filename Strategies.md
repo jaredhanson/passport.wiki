@@ -90,6 +90,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Goodreads](https://github.com/jaredhanson/passport-goodreads)
 - [Google](https://github.com/jaredhanson/passport-google) — OpenID
 - [Google](https://github.com/jaredhanson/passport-google-oauth) — OAuth, OAuth 2.0
+- [Google](https://github.com/kkkon/passport-google-openidconnect) — OpenID Connect
 - [Gowalla](https://github.com/jaredhanson/passport-gowalla)
 - [HackID](https://github.com/HackBerkeley/passport-hackid)
 - [human/api](https://github.com/humanapi/passport-humanapi)
