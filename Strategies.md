@@ -234,3 +234,4 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 
 - [Anonymous](https://github.com/jaredhanson/passport-anonymous)
 - [Dummy](https://github.com/developmentseed/passport-dummy)
+- [Url-token](https://github.com/yarax/passport-url)
