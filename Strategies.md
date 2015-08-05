@@ -85,6 +85,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [FreedomWorks](https://github.com/carlos8f/passport-freedomworks)
 - [FreshBooks](https://github.com/MichaelJCole/passport-freshbooks)
 - [Geeklist](https://github.com/despekiroule/passport-geeklist)
+- [Geocaching](https://github.com/ludoo0d0a/passport-geocaching)
 - [Geoloqi](https://github.com/jaredhanson/passport-geoloqi)
 - [GitHub](https://github.com/jaredhanson/passport-github)
 - [Goodreads](https://github.com/jaredhanson/passport-goodreads)
