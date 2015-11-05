@@ -77,6 +77,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Facebook Token](https://github.com/drudge/passport-facebook-token) — authenticates a previously issued access token
 - [FamilySearch](https://github.com/jaredhanson/passport-familysearch) — OAuth, OAuth 2.0
 - [Fitbit](https://github.com/jaredhanson/passport-fitbit)
+- [FIWARE](https://github.com/conwetlab/passport-fiware-oauth) — OAuth 2.0
 - [Flattr](https://github.com/freenerd/passport-flattr)
 - [Flickr](https://github.com/johnnyhalife/passport-flickr)
 - [Force.com](https://github.com/joshbirk/passport-forcedotcom) — used with Salesforce, Force.com, and Database.com
