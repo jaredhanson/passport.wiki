@@ -4,6 +4,7 @@ Modules listed on this page are related to Passport in useful ways.
 - [Framework Adapters](#framework-adapters)
 - [User Management](#user-management)
 - [Authorization](#authorization)
+- [Data Models](#data-models)
 
 <a name="framework-adapters"></a>
 ## [Framework Adapters](#framework-adapters)
@@ -25,6 +26,11 @@ Modules listed on this page are related to Passport in useful ways.
 
 - [Authorized](https://github.com/tschaub/authorized) — Action based authorization middleware
 - [connect-roles](https://github.com/ForbesLindesay/connect-roles) — Synchronous action based authorization middleware
+
+<a name="data-models"></a>
+## [Data Models](#data-models)
+
+- [membership.db](https://github.com/membership/membership.db) — SQL database schema boilerplate for user accounts, roles, and authentication tokens / claims
 
 ## Client-Side Libraries
 
