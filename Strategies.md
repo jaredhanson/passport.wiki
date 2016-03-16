@@ -76,6 +76,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Facebook Canvas Apps](https://github.com/missinglink/passport-facebook-canvas)
 - [Facebook Token](https://github.com/drudge/passport-facebook-token) — authenticates a previously issued access token
 - [FamilySearch](https://github.com/jaredhanson/passport-familysearch) — OAuth, OAuth 2.0
+- [Fanfou](https://github.com/didikeke/passport-fanfou)
 - [Fitbit](https://github.com/jaredhanson/passport-fitbit)
 - [FIWARE](https://github.com/conwetlab/passport-fiware-oauth) — OAuth 2.0
 - [Flattr](https://github.com/freenerd/passport-flattr)
