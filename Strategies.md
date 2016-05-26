@@ -55,6 +55,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Buffer](https://github.com/despekiroule/passport-bufferap)
 - [BlueMix](https://github.com/m1nhhoang/passport-bluemix) - IBM ID - OAuth 2.0
 - [Chalkable](https://github.com/headlessme/passport-chalkable-oauth2)
+- [Cisco Spark](https://github.com/bmoyroud/passport-cisco-spark) — OAuth 2.0
 - [Cloud Foundry](https://github.com/rajaraodv/passport-cloudfoundry) — OAuth 2.0
 - [Cloud Foundry](https://github.com/rajaraodv/passport-cloudfoundry-openidconnect) — OpenID Connect
 - [Coinbase](https://github.com/idris/passport-coinbase) - OAuth 2.0
