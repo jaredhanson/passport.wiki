@@ -225,6 +225,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Hash](https://github.com/yuri-karadzhov/passport-hash) — hash query parameter or X-Auth-Hash header
 - [Hawk](https://github.com/jfromaniello/passport-hawk) — HTTP Hawk scheme, [hueniverse/hawk](https://github.com/hueniverse/hawk)
 - [Local API Key](https://github.com/cholalabs/passport-localapikey) — apikey query parameter or request body
+- [Header API Key](https://github.com/hydra-newmedia/passport-headerapikey) — apikey header parameter (eg. "Authorization: Api-Key 12340d913d049...e1c23f4e91d")
 - [OAuth](https://github.com/jaredhanson/passport-http-oauth) — HTTP OAuth scheme,  [RFC 5849](http://tools.ietf.org/html/rfc5849)
 - [OAuth 2.0 Client Password](https://github.com/jaredhanson/passport-oauth2-client-password) — OAuth 2.0 client password, [RFC 6749](http://tools.ietf.org/html/rfc6749#section-2.3.1)
 - [OAuth 2.0 JWT Client Assertion](https://github.com/xtuple/passport-oauth2-jwt-bearer) — JWT profile of OAuth 2.0 assertions, [draft-jones-oauth-jwt-bearer](http://tools.ietf.org/html/draft-jones-oauth-jwt-bearer)
