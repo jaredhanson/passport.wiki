@@ -130,7 +130,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Odnoklassniki](https://github.com/ozon1234/passport-odnoklassniki)
 - [Ohloh](https://github.com/jaredhanson/passport-ohloh)
 - [OpenStreetMap](https://github.com/jaredhanson/passport-openstreetmap)
-- [Outlook](https://github.com/clocked0ne/passport-outlook) - OAuth
+- [Outlook](https://github.com/clocked0ne/passport-outlook) - OAuth 2.0
 - [PayPal](https://github.com/jaredhanson/passport-paypal) — OpenID
 - [PayPal](https://github.com/jaredhanson/passport-paypal-oauth) — OAuth
 - [Persona](https://github.com/jaredhanson/passport-persona) — BrowserID fallback IdP operated by Mozilla 
