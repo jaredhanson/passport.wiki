@@ -101,6 +101,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [imgur](https://github.com/mindfreakthemon/passport-imgur)
 - [Indiana University CAS](https://github.com/soichih/passport-iucas) 
 - [Instagram](https://github.com/jaredhanson/passport-instagram)
+- [Intercom](https://github.com/intercom/passport-intercom)
 - [Intuit](https://github.com/jaredhanson/passport-intuit) — OpenID
 - [Intuit](https://github.com/jaredhanson/passport-intuit-oauth) — OAuth
 - [JWTCookieCombo](https://github.com/codebarista/passport-jwt-cookiecombo) – JSON Web Token
