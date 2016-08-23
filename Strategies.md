@@ -17,6 +17,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 
 - [Local](https://github.com/jaredhanson/passport-local) — username and password form submission
 - [Remember Me](https://github.com/jaredhanson/passport-remember-me) — remember me cookie
+- [Easy No Password](https://github.com/vote539/easy-no-password) — passwordless authentication with a code delivered via email or SMS
 
 <a name="standards"></a>
 ## [Standards](#standards)
