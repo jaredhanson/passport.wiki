@@ -141,6 +141,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Podio](https://github.com/mjpearson/passport-podio) — by [@mjpearson](https://github.com/mjpearson)
 - [Podio](https://github.com/chilts/passport-podio) — by [@chilts](https://github.com/chilts)
 - [Predix] (https://github.com/PredixDev/passport-predix-oauth)
+- [Privakey] (https://github.com/privakey/passport-privakey)
 - [QQ](https://github.com/AndyShang/passport-qq)
 - [Rakuten](https://github.com/gologo13/passport-rakuten)
 - [Rdio](https://github.com/jaredhanson/passport-rdio)
