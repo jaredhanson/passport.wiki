@@ -171,6 +171,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Strava](https://github.com/derrickpelletier/passport-strava)
 - [SUPINFO](https://github.com/godezinc/passport-supinfo)
 - [Teambox](https://github.com/teambox/passport-teambox)
+- [Teamsnap](https://github.com/7elephants/passport-teamsnap) — OAuth 2.0
 - [Tencent QQ](https://github.com/heroicyang/passport-tqq)
 - [Texas School Safety Center](https://github.com/TxSSC/passport-txssc)
 - [The City](https://github.com/robertleib/passport-thecity) — OAuth 2.0
