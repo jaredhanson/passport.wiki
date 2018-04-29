@@ -113,6 +113,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Justin.tv](https://github.com/jaredhanson/passport-justintv)
 - [Kreativität trifft Technik](https://github.com/ktt-ol/passport-ktt)
 - [Kerberos-GSS-Wrapper](https://github.com/mukundha/kerberos-gss-wrapper)
+- [Lichess OAuth2](https://github.com/ornicar/passport-lichess)
 - [LinkedIn OAuth1.a](https://github.com/jaredhanson/passport-linkedin)
 - [LinkedIn OAuth2](https://github.com/auth0/passport-linkedin-oauth2)
 - [Mail.Ru](https://github.com/tiberule/passport-mailru)
