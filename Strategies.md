@@ -67,6 +67,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Default Dynamics](https://github.com/cayasso/passport-dd)
 - [Desk.com](https://github.com/Mistat/passport-deskcom)
 - [Digg](https://github.com/jaredhanson/passport-digg)
+- [Discord](https://github.com/nicholastay/passport-discord)
 - [doctape](https://github.com/doctape/passport-doctape)
 - [DocuSign](https://github.com/docusign/passport-docusign)
 - [douban](https://github.com/ktmud/passport-douban)
