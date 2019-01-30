@@ -132,6 +132,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Nest](https://github.com/nestlabs/passport-nest)
 - [Netatmo](https://github.com/Nibbler999/passport-netatmo)
 - [Netflix](https://github.com/jaredhanson/passport-netflix)
+- [Netlify](https://github.com/skogsmaskin/passport-netlify)
 - [NTLM/SPNEGO](https://github.com/kkleokrish/passport-ntlm)
 - [Nylas](https://github.com/ewdave/passport-nylas)
 - [oDesk](https://github.com/dglittle/passport-odesk)
