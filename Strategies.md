@@ -187,6 +187,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Twitter](https://github.com/jaredhanson/passport-twitter)
 - [Twitter Token](https://github.com/drudge/passport-twitter-token) — authenticates a previously issued OAuth token
 - [Typetalk](https://github.com/is2ei/passport-typetalk)
+- [UltraAuth](https://github.com/ultraauth/passport-ultraauth)
 - [University of Cambridge](https://github.com/ForbesLindesay/passport-raven) (Raven)
 - [University of Warwick](https://github.com/UniversityofWarwick/passport-warwick-sso-oauth)
 - [Untappd](https://github.com/shuhei/passport-untappd)
