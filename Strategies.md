@@ -33,6 +33,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 <a name="providers"></a>
 ## [Providers](#providers)
 
+- [Gluu](https://github.com/GluuFederation/passport-oxd)
 - [23andMe](https://github.com/mowens/passport-23andme)
 - [37signals](https://github.com/jaredhanson/passport-37signals)
 - [500px](https://github.com/jeremybenaim/passport-500px)
