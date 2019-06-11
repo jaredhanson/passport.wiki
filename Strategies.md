@@ -154,6 +154,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Privakey](https://github.com/privakey/passport-privakey)
 - [QQ](https://github.com/AndyShang/passport-qq)
 - [Rakuten](https://github.com/gologo13/passport-rakuten)
+- [Rainbow](https://github.com/Rainbow-CPaaS/passport-rainbow-oauth2)
 - [Rdio](https://github.com/jaredhanson/passport-rdio)
 - [Readability](https://github.com/jaredhanson/passport-readability)
 - [reddit](https://github.com/Slotos/passport-reddit)
