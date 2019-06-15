@@ -44,6 +44,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Animexx](https://github.com/sargodarya/passport-animexx)
 - [AOL](https://github.com/jaredhanson/passport-aol)
 - [AppFigures](https://github.com/SpiderStrategies/passport-appfigures)
+- [Apple](https://github.com/Techofficer/passport-apple)
 - [App.net](https://github.com/mowens/passport-appdotnet)
 - [Asana](https://github.com/nickls/passport-asana)
 - [Assembla](https://github.com/maxiperezc/passport-assembla)
