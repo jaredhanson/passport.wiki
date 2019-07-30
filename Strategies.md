@@ -146,6 +146,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Outlook](https://github.com/clocked0ne/passport-outlook) - OAuth 2.0
 - [PayPal](https://github.com/jaredhanson/passport-paypal) — OpenID
 - [PayPal](https://github.com/jaredhanson/passport-paypal-oauth) — OAuth
+- [PhantAuth](https://github.com/phantauth/passport-phantauth)
 - [Persona](https://github.com/jaredhanson/passport-persona) — BrowserID fallback IdP operated by Mozilla 
 - [picplz](https://github.com/jaredhanson/passport-picplz)
 - [Pinterest](https://github.com/analog-nico/passport-pinterest)
