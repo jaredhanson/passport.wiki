@@ -176,7 +176,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Steam](https://github.com/liamcurry/passport-steam)
 - [Stitchz](https://github.com/stitchzdotnet/passport-stitchz)
 - [StockTwits](https://github.com/simov/passport-stocktwits)
-- [Stripe](https://github.com/huffpostlabs/passport-stripe)
+- [Stripe](https://github.com/mathisonian/passport-stripe/)
 - [Strava](https://github.com/derrickpelletier/passport-strava)
 - [SUPINFO](https://github.com/godezinc/passport-supinfo)
 - [Teambox](https://github.com/teambox/passport-teambox)
