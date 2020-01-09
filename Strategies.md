@@ -25,6 +25,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [OpenID](https://github.com/jaredhanson/passport-openid)
 - [OpenID Connect](https://github.com/jaredhanson/passport-openidconnect)
 - [OAuth](https://github.com/jaredhanson/passport-oauth) — implements OAuth 1.0 and OAuth 2.0
+- [OAuth2 + OpenID Profile](https://github.com/kertof/passport-openid-oauth20) - implements OAuth2.0 with OPenID profile parsing.
 - [BrowserID](https://github.com/jaredhanson/passport-browserid)
 - [SAML](https://github.com/bergie/passport-saml) — implements SAML 2.0
 - [WS-Federation + SAML 2.0](https://github.com/auth10/passport-wsfed-saml2) — implements WS-Federation with support for SAML 2.0 tokens
