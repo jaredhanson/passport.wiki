@@ -67,6 +67,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Cloud Foundry](https://github.com/rajaraodv/passport-cloudfoundry) — OAuth 2.0
 - [Cloud Foundry](https://github.com/rajaraodv/passport-cloudfoundry-openidconnect) — OpenID Connect
 - [Coinbase](https://github.com/idris/passport-coinbase) - OAuth 2.0
+- [Curity](https://github.com/curityio/passport-curity)
 - [DailyCred](https://github.com/hstove/passport-dailycred)
 - [Default Dynamics](https://github.com/cayasso/passport-dd)
 - [Desk.com](https://github.com/Mistat/passport-deskcom)
