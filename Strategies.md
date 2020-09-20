@@ -54,6 +54,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Auth0](https://github.com/auth0/passport-auth0)
 - [Authentiq](https://github.com/AuthentiqID/passport-authentiq) — OpenID Connect
 - [Authic](https://github.com/authic/passport-authic)
+- [Autodesk Forge](https://github.com/prolincur/passport-forge)
 - [AWS SES](https://github.com/mtso/passport-ses) — password-less authentication with AWS SES email delivery
 - [Baidu](https://github.com/xiaoao/passport-baidu)
 - [Beatport](https://github.com/fastman/passport-beatport)
