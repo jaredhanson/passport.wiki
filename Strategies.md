@@ -230,6 +230,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [LDAP](https://github.com/vesse/passport-ldapauth)  — integration with LDAP directory services
 - [OpenAM](https://github.com/alesium/passport-openam)
 - [OpenSSO](https://github.com/oroce/passport-opensso)
+- [Osso] (https://github.cin/enterprise-oss/passport-osso)
 
 
 <a name="enterprise-content-management-systems"></a>
