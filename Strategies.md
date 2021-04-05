@@ -168,6 +168,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [reddit](https://github.com/Slotos/passport-reddit)
 - [Renren](https://github.com/xinbenlv/passport-renren)
 - [RunKeeper](https://github.com/jaredhanson/passport-runkeeper)
+- [Schoology](https://github.com/saumyasinghal747/passport-schoology-oauth)
 - [Sense](https://github.com/mrquincle/passport-sense)
 - [Sina Weibo](https://github.com/kfll/passport-sina)
 - [Singly](https://github.com/Singly/passport-singly)
