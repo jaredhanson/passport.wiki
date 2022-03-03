@@ -51,6 +51,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Asana](https://github.com/nickls/passport-asana)
 - [Assembla](https://github.com/maxiperezc/passport-assembla)
 - [AT&T Foundry](https://github.com/att-innovate/passport-att-alpha)
+- [Authing](https://github.com/authing/passport-authing)
 - [Auth0](https://github.com/auth0/passport-auth0)
 - [Authentiq](https://github.com/AuthentiqID/passport-authentiq) — OpenID Connect
 - [Authic](https://github.com/authic/passport-authic)
