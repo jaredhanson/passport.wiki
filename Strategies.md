@@ -126,6 +126,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Lichess OAuth2](https://github.com/ornicar/passport-lichess)
 - [LinkedIn OAuth1.a](https://github.com/jaredhanson/passport-linkedin)
 - [LinkedIn OAuth2](https://github.com/auth0/passport-linkedin-oauth2)
+- [LITauth](https://github.com/LITdevs/passport-litauth)
 - [Mail.Ru](https://github.com/tiberule/passport-mailru)
 - [MailChimp](https://github.com/brainflake/passport-mailchimp)
 - [me2day](https://github.com/outsideris/passport-me2day)
