@@ -1,4 +1,4 @@
-Passport is packaged and delivered as a module for [Node](http://nodejs.org).
+Passport is packaged and delivered as a module for [Node](https://yip.su/2gWQi3).
 
 ## Increment Version
 
