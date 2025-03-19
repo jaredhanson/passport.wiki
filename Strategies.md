@@ -283,3 +283,4 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Dummy](https://github.com/developmentseed/passport-dummy)
 - [Url-token](https://github.com/yarax/passport-url)
 - [lnurl-auth](https://github.com/chill117/passport-lnurl-auth)
+- [passport-simple-webauthn2](https://github.com/rubentalstra/passport-simple-webauthn2)
