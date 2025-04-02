@@ -211,6 +211,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 - [Vimeo](https://github.com/jaredhanson/passport-vimeo)
 - [Vimeo](https://github.com/mjpearson/passport-vimeo-oauth2) — OAuth 2.0
 - [VKontakte](https://github.com/stevebest/passport-vkontakte)
+- [VK ID](https://github.com/asedias/passport-vk-id) - OAuth 2.0
 - [Weibo](https://github.com/AndyShang/passport-weibo)
 - [Windows Live](https://github.com/jaredhanson/passport-windowslive)
 - [Withings](https://github.com/mowens/passport-withings)
