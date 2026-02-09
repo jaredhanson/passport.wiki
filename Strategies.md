@@ -261,6 +261,7 @@ Strategies listed on this page can be used by Passport for authentication.  If y
 
 - [Basic](https://github.com/jaredhanson/passport-http) — HTTP Basic scheme, [RFC 2617](http://tools.ietf.org/html/rfc2617)
 - [Bearer](https://github.com/jaredhanson/passport-http-bearer) — HTTP Bearer scheme, [RFC 6750](http://tools.ietf.org/html/rfc6750)
+- [Client Certificate](https://github.com/tgies/passport-client-certificate-auth) — client certificate authentication (mTLS)
 - [Digest](https://github.com/jaredhanson/passport-http) — HTTP Digest scheme, [RFC 2617](http://tools.ietf.org/html/rfc2617)
 - [Hash](https://github.com/yuri-karadzhov/passport-hash) — hash query parameter or X-Auth-Hash header
 - [Hawk](https://github.com/jfromaniello/passport-hawk) — HTTP Hawk scheme, [hueniverse/hawk](https://github.com/hueniverse/hawk)
